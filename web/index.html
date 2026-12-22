@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkewTrace: профиль перекоса</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true"></span>
+    <div>
+      <h1>SkewTrace</h1>
+      <p>Кросс-уровневый профиль задач YARN</p>
+    </div>
+  </div>
+  <div class="status" id="status">подключение</div>
+</header>
+
+<nav class="tabs" aria-label="Разделы">
+  <button data-view="apps" class="active">Приложения</button>
+  <button data-view="findings">Находки</button>
+  <button data-view="scenarios">Сценарии</button>
+</nav>
+
+<main>
+  <section id="view-apps" class="view active">
+    <div class="toolbar">
+      <label>Поиск <input id="app-search" type="search" placeholder="имя, очередь, пользователь"></label>
+      <span class="hint" id="apps-count"></span>
+    </div>
+    <div id="apps" class="list"></div>
+    <div id="app-card" class="card hidden"></div>
+  </section>
+
+  <section id="view-findings" class="view">
+    <div class="toolbar">
+      <label>Уровень
+        <select id="finding-level">
+          <option value="">любой</option>
+          <option value="high">high</option>
+          <option value="medium">medium</option>
+          <option value="low">low</option>
+        </select>
+      </label>
+      <label>Статус
+        <select id="finding-status">
+          <option value="">любой</option>
+          <option value="new">new</option>
+          <option value="acknowledged">acknowledged</option>
+          <option value="rejected">rejected</option>
+        </select>
+      </label>
+      <span class="hint" id="findings-count"></span>
+    </div>
+    <div id="findings" class="list"></div>
+    <div id="finding-card" class="card hidden"></div>
+  </section>
+
+  <section id="view-scenarios" class="view">
+    <p class="hint">Сценарии генерируются локально с фиксированным seed. Запись в хранилище это явное действие.</p>
+    <div id="scenarios" class="grid"></div>
+  </section>
+</main>
+
+<footer>
+  <span>SkewTrace</span>
+  <span id="last-event"></span>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

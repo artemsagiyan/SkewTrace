@@ -1,0 +1,32 @@
+services:
+  skewtrace:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: skewtrace:local
+    command:
+      - "-listen"
+      - "0.0.0.0:8080"
+      - "-data"
+      - "/var/lib/skewtrace/skewtrace.json"
+      - "-demo"
+    environment:
+      SKEWTRACE_ADMIN_TOKEN_FILE: /run/secrets/admin_token
+      SKEWTRACE_INGEST_TOKEN_FILE: /run/secrets/ingest_token
+    ports:
+      - "8080:8080"
+    volumes:
+      - skewtrace-data:/var/lib/skewtrace
+    secrets:
+      - admin_token
+      - ingest_token
+    restart: unless-stopped
+
+secrets:
+  admin_token:
+    file: ./secrets/admin.token
+  ingest_token:
+    file: ./secrets/ingest.token
+
+volumes:
+  skewtrace-data:

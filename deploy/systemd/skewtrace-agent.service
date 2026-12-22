@@ -1,0 +1,24 @@
+[Unit]
+Description=SkewTrace cgroup agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=skewtrace
+Group=skewtrace
+EnvironmentFile=/etc/skewtrace/agent.env
+ExecStart=/usr/local/bin/skewagent
+Restart=on-failure
+RestartSec=5
+
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/skewtrace
+ReadOnlyPaths=/etc/skewtrace /sys/fs/cgroup /proc
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

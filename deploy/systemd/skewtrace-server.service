@@ -1,0 +1,24 @@
+[Unit]
+Description=SkewTrace correlation service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=skewtrace
+Group=skewtrace
+EnvironmentFile=/etc/skewtrace/skewtrace.env
+ExecStart=/usr/local/bin/skewtrace -data /var/lib/skewtrace/skewtrace.json
+Restart=on-failure
+RestartSec=3
+
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/skewtrace
+ReadOnlyPaths=/etc/skewtrace
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target
