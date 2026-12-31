@@ -560576,6 +560576,1410 @@
         "node_id": "local-demo",
         "load1": 0.07,
         "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:15:56.983003064Z",
+        "node_id": "local-demo",
+        "load1": 0.14,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:01.979167127Z",
+        "node_id": "local-demo",
+        "load1": 0.21,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:06.983406396Z",
+        "node_id": "local-demo",
+        "load1": 0.27,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:11.982901647Z",
+        "node_id": "local-demo",
+        "load1": 0.33,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:16.979066098Z",
+        "node_id": "local-demo",
+        "load1": 0.39,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:21.983051937Z",
+        "node_id": "local-demo",
+        "load1": 0.43,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:26.979105918Z",
+        "node_id": "local-demo",
+        "load1": 0.48,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:31.982418512Z",
+        "node_id": "local-demo",
+        "load1": 0.52,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:36.978740948Z",
+        "node_id": "local-demo",
+        "load1": 0.72,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:41.982732374Z",
+        "node_id": "local-demo",
+        "load1": 0.74,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:46.9820724Z",
+        "node_id": "local-demo",
+        "load1": 1.08,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:51.98237878Z",
+        "node_id": "local-demo",
+        "load1": 1.08,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:16:56.979162556Z",
+        "node_id": "local-demo",
+        "load1": 1.15,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:01.982466812Z",
+        "node_id": "local-demo",
+        "load1": 1.14,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:06.979005051Z",
+        "node_id": "local-demo",
+        "load1": 1.13,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:11.982523821Z",
+        "node_id": "local-demo",
+        "load1": 1.12,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:16.983041403Z",
+        "node_id": "local-demo",
+        "load1": 1.11,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:21.9788258Z",
+        "node_id": "local-demo",
+        "load1": 1.1,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:26.982717304Z",
+        "node_id": "local-demo",
+        "load1": 1.09,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:31.982306655Z",
+        "node_id": "local-demo",
+        "load1": 1.08,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:36.982821661Z",
+        "node_id": "local-demo",
+        "load1": 1.08,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:41.981416794Z",
+        "node_id": "local-demo",
+        "load1": 1.07,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:46.978792124Z",
+        "node_id": "local-demo",
+        "load1": 1.06,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:51.982745138Z",
+        "node_id": "local-demo",
+        "load1": 1.06,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:17:56.982534549Z",
+        "node_id": "local-demo",
+        "load1": 1.05,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:01.98258136Z",
+        "node_id": "local-demo",
+        "load1": 1.05,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:06.978524294Z",
+        "node_id": "local-demo",
+        "load1": 1.21,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:11.978987494Z",
+        "node_id": "local-demo",
+        "load1": 1.19,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:16.978469434Z",
+        "node_id": "local-demo",
+        "load1": 1.17,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:21.983151902Z",
+        "node_id": "local-demo",
+        "load1": 1.16,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:26.979195536Z",
+        "node_id": "local-demo",
+        "load1": 1.15,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:31.978623267Z",
+        "node_id": "local-demo",
+        "load1": 1.13,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:36.979051501Z",
+        "node_id": "local-demo",
+        "load1": 1.12,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:41.979187097Z",
+        "node_id": "local-demo",
+        "load1": 1.11,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:46.979181536Z",
+        "node_id": "local-demo",
+        "load1": 1.18,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:51.982501633Z",
+        "node_id": "local-demo",
+        "load1": 1.25,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:18:56.979140086Z",
+        "node_id": "local-demo",
+        "load1": 1.31,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:01.97916743Z",
+        "node_id": "local-demo",
+        "load1": 1.37,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:06.978359614Z",
+        "node_id": "local-demo",
+        "load1": 1.34,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:11.983152203Z",
+        "node_id": "local-demo",
+        "load1": 1.47,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:16.978545027Z",
+        "node_id": "local-demo",
+        "load1": 1.51,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:21.982564119Z",
+        "node_id": "local-demo",
+        "load1": 1.47,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:26.982690216Z",
+        "node_id": "local-demo",
+        "load1": 1.43,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:31.982228572Z",
+        "node_id": "local-demo",
+        "load1": 1.56,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:36.982646297Z",
+        "node_id": "local-demo",
+        "load1": 1.59,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:41.978806691Z",
+        "node_id": "local-demo",
+        "load1": 1.55,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:46.982693869Z",
+        "node_id": "local-demo",
+        "load1": 1.66,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:51.979124487Z",
+        "node_id": "local-demo",
+        "load1": 1.69,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:19:56.982264689Z",
+        "node_id": "local-demo",
+        "load1": 1.63,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:01.98262465Z",
+        "node_id": "local-demo",
+        "load1": 1.58,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:06.978838791Z",
+        "node_id": "local-demo",
+        "load1": 1.54,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:11.979233843Z",
+        "node_id": "local-demo",
+        "load1": 1.41,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:16.978331509Z",
+        "node_id": "local-demo",
+        "load1": 1.38,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:21.978995983Z",
+        "node_id": "local-demo",
+        "load1": 1.43,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:26.978368747Z",
+        "node_id": "local-demo",
+        "load1": 1.39,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:31.982903502Z",
+        "node_id": "local-demo",
+        "load1": 1.44,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:36.978547716Z",
+        "node_id": "local-demo",
+        "load1": 1.41,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:41.978908696Z",
+        "node_id": "local-demo",
+        "load1": 1.38,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:46.979294702Z",
+        "node_id": "local-demo",
+        "load1": 1.35,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:51.979274424Z",
+        "node_id": "local-demo",
+        "load1": 1.96,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:20:56.983054609Z",
+        "node_id": "local-demo",
+        "load1": 1.88,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:01.979235096Z",
+        "node_id": "local-demo",
+        "load1": 1.81,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:06.978825492Z",
+        "node_id": "local-demo",
+        "load1": 1.75,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:11.97843822Z",
+        "node_id": "local-demo",
+        "load1": 1.69,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:16.982775964Z",
+        "node_id": "local-demo",
+        "load1": 1.71,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:21.982891738Z",
+        "node_id": "local-demo",
+        "load1": 1.65,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:26.978348421Z",
+        "node_id": "local-demo",
+        "load1": 1.6,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:31.978974398Z",
+        "node_id": "local-demo",
+        "load1": 1.55,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:36.983161378Z",
+        "node_id": "local-demo",
+        "load1": 1.51,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:41.982823233Z",
+        "node_id": "local-demo",
+        "load1": 1.55,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:46.982701823Z",
+        "node_id": "local-demo",
+        "load1": 1.5,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:51.982124027Z",
+        "node_id": "local-demo",
+        "load1": 1.46,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:21:56.982520921Z",
+        "node_id": "local-demo",
+        "load1": 1.43,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:01.982890527Z",
+        "node_id": "local-demo",
+        "load1": 1.39,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:06.983146611Z",
+        "node_id": "local-demo",
+        "load1": 1.36,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:11.979230164Z",
+        "node_id": "local-demo",
+        "load1": 1.33,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:16.982015851Z",
+        "node_id": "local-demo",
+        "load1": 1.3,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:21.978640908Z",
+        "node_id": "local-demo",
+        "load1": 1.28,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:26.982952393Z",
+        "node_id": "local-demo",
+        "load1": 1.34,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:31.983204565Z",
+        "node_id": "local-demo",
+        "load1": 1.31,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:36.978590748Z",
+        "node_id": "local-demo",
+        "load1": 1.29,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:41.982539565Z",
+        "node_id": "local-demo",
+        "load1": 1.26,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:46.983056551Z",
+        "node_id": "local-demo",
+        "load1": 1.24,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:51.982645042Z",
+        "node_id": "local-demo",
+        "load1": 1.22,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:22:56.982696635Z",
+        "node_id": "local-demo",
+        "load1": 1.2,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:01.979306675Z",
+        "node_id": "local-demo",
+        "load1": 1.11,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:06.978623035Z",
+        "node_id": "local-demo",
+        "load1": 1.1,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:11.97883877Z",
+        "node_id": "local-demo",
+        "load1": 1.01,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:16.979294363Z",
+        "node_id": "local-demo",
+        "load1": 0.93,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:21.983054286Z",
+        "node_id": "local-demo",
+        "load1": 0.85,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:26.978383601Z",
+        "node_id": "local-demo",
+        "load1": 0.79,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:31.982739876Z",
+        "node_id": "local-demo",
+        "load1": 0.72,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:36.978802214Z",
+        "node_id": "local-demo",
+        "load1": 0.74,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:41.982263453Z",
+        "node_id": "local-demo",
+        "load1": 0.68,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:46.983150462Z",
+        "node_id": "local-demo",
+        "load1": 0.63,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:51.978587078Z",
+        "node_id": "local-demo",
+        "load1": 0.66,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:23:56.979118656Z",
+        "node_id": "local-demo",
+        "load1": 0.61,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:01.982694008Z",
+        "node_id": "local-demo",
+        "load1": 0.56,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:06.979076057Z",
+        "node_id": "local-demo",
+        "load1": 0.59,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:11.978476891Z",
+        "node_id": "local-demo",
+        "load1": 0.54,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:16.982729018Z",
+        "node_id": "local-demo",
+        "load1": 0.5,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:21.982150677Z",
+        "node_id": "local-demo",
+        "load1": 0.46,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:26.982324942Z",
+        "node_id": "local-demo",
+        "load1": 0.42,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:31.981562719Z",
+        "node_id": "local-demo",
+        "load1": 0.39,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:36.979182537Z",
+        "node_id": "local-demo",
+        "load1": 0.36,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:41.978537137Z",
+        "node_id": "local-demo",
+        "load1": 0.33,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:46.979225687Z",
+        "node_id": "local-demo",
+        "load1": 0.3,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:51.979155009Z",
+        "node_id": "local-demo",
+        "load1": 0.28,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:24:56.982829681Z",
+        "node_id": "local-demo",
+        "load1": 0.26,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:01.982561878Z",
+        "node_id": "local-demo",
+        "load1": 0.24,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:06.983067431Z",
+        "node_id": "local-demo",
+        "load1": 0.22,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:11.98225425Z",
+        "node_id": "local-demo",
+        "load1": 0.2,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:16.982760893Z",
+        "node_id": "local-demo",
+        "load1": 0.18,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:21.982091054Z",
+        "node_id": "local-demo",
+        "load1": 0.17,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:26.982434719Z",
+        "node_id": "local-demo",
+        "load1": 0.15,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:31.982871705Z",
+        "node_id": "local-demo",
+        "load1": 0.14,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:36.978806516Z",
+        "node_id": "local-demo",
+        "load1": 0.13,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:41.983108979Z",
+        "node_id": "local-demo",
+        "load1": 0.12,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:46.983001296Z",
+        "node_id": "local-demo",
+        "load1": 0.11,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:51.97916369Z",
+        "node_id": "local-demo",
+        "load1": 0.1,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:25:56.983183501Z",
+        "node_id": "local-demo",
+        "load1": 0.09,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:01.979132153Z",
+        "node_id": "local-demo",
+        "load1": 0.25,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:06.979198426Z",
+        "node_id": "local-demo",
+        "load1": 0.22,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:11.982364797Z",
+        "node_id": "local-demo",
+        "load1": 0.21,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:16.978842714Z",
+        "node_id": "local-demo",
+        "load1": 0.19,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:21.979088919Z",
+        "node_id": "local-demo",
+        "load1": 0.17,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:26.979110124Z",
+        "node_id": "local-demo",
+        "load1": 0.16,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:31.978676672Z",
+        "node_id": "local-demo",
+        "load1": 0.15,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:36.978445878Z",
+        "node_id": "local-demo",
+        "load1": 0.14,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:41.978854259Z",
+        "node_id": "local-demo",
+        "load1": 0.12,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:46.98239912Z",
+        "node_id": "local-demo",
+        "load1": 0.11,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:51.978817043Z",
+        "node_id": "local-demo",
+        "load1": 0.18,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:26:56.982812005Z",
+        "node_id": "local-demo",
+        "load1": 0.17,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:01.981428874Z",
+        "node_id": "local-demo",
+        "load1": 0.16,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:06.982636062Z",
+        "node_id": "local-demo",
+        "load1": 0.14,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:11.982984999Z",
+        "node_id": "local-demo",
+        "load1": 0.13,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:16.978536683Z",
+        "node_id": "local-demo",
+        "load1": 0.12,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:21.978523174Z",
+        "node_id": "local-demo",
+        "load1": 0.11,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:26.979051732Z",
+        "node_id": "local-demo",
+        "load1": 0.1,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:31.979395717Z",
+        "node_id": "local-demo",
+        "load1": 0.17,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:36.978507733Z",
+        "node_id": "local-demo",
+        "load1": 0.16,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:41.979059941Z",
+        "node_id": "local-demo",
+        "load1": 0.23,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:46.978724961Z",
+        "node_id": "local-demo",
+        "load1": 0.21,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:51.978497705Z",
+        "node_id": "local-demo",
+        "load1": 0.19,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:27:56.981387647Z",
+        "node_id": "local-demo",
+        "load1": 0.26,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:01.982287298Z",
+        "node_id": "local-demo",
+        "load1": 0.24,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:06.982578112Z",
+        "node_id": "local-demo",
+        "load1": 0.22,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:11.978713566Z",
+        "node_id": "local-demo",
+        "load1": 0.28,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:16.978521967Z",
+        "node_id": "local-demo",
+        "load1": 0.34,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:21.978826102Z",
+        "node_id": "local-demo",
+        "load1": 0.39,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:26.982892409Z",
+        "node_id": "local-demo",
+        "load1": 0.36,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:31.982010339Z",
+        "node_id": "local-demo",
+        "load1": 0.33,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:36.982414254Z",
+        "node_id": "local-demo",
+        "load1": 0.3,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:41.978558728Z",
+        "node_id": "local-demo",
+        "load1": 0.44,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:46.979257363Z",
+        "node_id": "local-demo",
+        "load1": 0.4,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:51.982085261Z",
+        "node_id": "local-demo",
+        "load1": 0.37,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:28:56.979036305Z",
+        "node_id": "local-demo",
+        "load1": 0.34,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:01.982026251Z",
+        "node_id": "local-demo",
+        "load1": 0.31,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:06.978832012Z",
+        "node_id": "local-demo",
+        "load1": 0.29,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:11.978559013Z",
+        "node_id": "local-demo",
+        "load1": 0.35,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:16.982042411Z",
+        "node_id": "local-demo",
+        "load1": 0.32,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:21.978652791Z",
+        "node_id": "local-demo",
+        "load1": 0.29,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:26.978600601Z",
+        "node_id": "local-demo",
+        "load1": 0.27,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:31.979311542Z",
+        "node_id": "local-demo",
+        "load1": 0.25,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:36.979061568Z",
+        "node_id": "local-demo",
+        "load1": 0.23,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:41.982864878Z",
+        "node_id": "local-demo",
+        "load1": 0.21,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:46.978368217Z",
+        "node_id": "local-demo",
+        "load1": 0.19,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:51.983177506Z",
+        "node_id": "local-demo",
+        "load1": 0.18,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:29:56.982478031Z",
+        "node_id": "local-demo",
+        "load1": 0.16,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:01.983205811Z",
+        "node_id": "local-demo",
+        "load1": 0.15,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:06.983282097Z",
+        "node_id": "local-demo",
+        "load1": 0.14,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:11.97888222Z",
+        "node_id": "local-demo",
+        "load1": 0.12,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:16.979018271Z",
+        "node_id": "local-demo",
+        "load1": 0.11,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:21.979169668Z",
+        "node_id": "local-demo",
+        "load1": 0.1,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:26.979280843Z",
+        "node_id": "local-demo",
+        "load1": 0.1,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:31.98207253Z",
+        "node_id": "local-demo",
+        "load1": 0.09,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:36.978562497Z",
+        "node_id": "local-demo",
+        "load1": 0.08,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:41.978572229Z",
+        "node_id": "local-demo",
+        "load1": 0.07,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:46.982291873Z",
+        "node_id": "local-demo",
+        "load1": 0.07,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:51.982819754Z",
+        "node_id": "local-demo",
+        "load1": 0.06,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:30:56.98242785Z",
+        "node_id": "local-demo",
+        "load1": 0.06,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:01.979138064Z",
+        "node_id": "local-demo",
+        "load1": 0.05,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:06.982397008Z",
+        "node_id": "local-demo",
+        "load1": 0.05,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:11.978741714Z",
+        "node_id": "local-demo",
+        "load1": 0.04,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:16.978885588Z",
+        "node_id": "local-demo",
+        "load1": 0.04,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:21.981372576Z",
+        "node_id": "local-demo",
+        "load1": 0.04,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:26.978481565Z",
+        "node_id": "local-demo",
+        "load1": 0.03,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:31.98296431Z",
+        "node_id": "local-demo",
+        "load1": 0.03,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:36.978433116Z",
+        "node_id": "local-demo",
+        "load1": 0.03,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:41.982480573Z",
+        "node_id": "local-demo",
+        "load1": 0.03,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:46.98271768Z",
+        "node_id": "local-demo",
+        "load1": 0.02,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:51.982371028Z",
+        "node_id": "local-demo",
+        "load1": 0.02,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:31:56.978655489Z",
+        "node_id": "local-demo",
+        "load1": 0.02,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:01.978698526Z",
+        "node_id": "local-demo",
+        "load1": 0.02,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:06.982929121Z",
+        "node_id": "local-demo",
+        "load1": 0.02,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:11.982097476Z",
+        "node_id": "local-demo",
+        "load1": 0.01,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:16.982043988Z",
+        "node_id": "local-demo",
+        "load1": 0.09,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:21.982452835Z",
+        "node_id": "local-demo",
+        "load1": 0.17,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:26.978994203Z",
+        "node_id": "local-demo",
+        "load1": 0.15,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:31.982967468Z",
+        "node_id": "local-demo",
+        "load1": 0.14,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:36.979232359Z",
+        "node_id": "local-demo",
+        "load1": 0.21,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:41.978860445Z",
+        "node_id": "local-demo",
+        "load1": 0.19,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:46.98275667Z",
+        "node_id": "local-demo",
+        "load1": 0.18,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:51.982757416Z",
+        "node_id": "local-demo",
+        "load1": 0.16,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:32:56.982509958Z",
+        "node_id": "local-demo",
+        "load1": 0.15,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:01.978986414Z",
+        "node_id": "local-demo",
+        "load1": 0.14,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:06.979023391Z",
+        "node_id": "local-demo",
+        "load1": 0.13,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:11.979239051Z",
+        "node_id": "local-demo",
+        "load1": 0.12,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:16.983105279Z",
+        "node_id": "local-demo",
+        "load1": 0.11,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:21.982037706Z",
+        "node_id": "local-demo",
+        "load1": 0.5,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:26.982906037Z",
+        "node_id": "local-demo",
+        "load1": 0.54,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:31.979331831Z",
+        "node_id": "local-demo",
+        "load1": 0.5,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:36.978886351Z",
+        "node_id": "local-demo",
+        "load1": 0.46,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:41.982745471Z",
+        "node_id": "local-demo",
+        "load1": 0.42,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:46.982852329Z",
+        "node_id": "local-demo",
+        "load1": 0.39,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:51.982983473Z",
+        "node_id": "local-demo",
+        "load1": 0.35,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:33:56.982136333Z",
+        "node_id": "local-demo",
+        "load1": 0.33,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:01.978446179Z",
+        "node_id": "local-demo",
+        "load1": 0.3,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:06.979041036Z",
+        "node_id": "local-demo",
+        "load1": 0.43,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:11.979266614Z",
+        "node_id": "local-demo",
+        "load1": 0.4,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:16.978620644Z",
+        "node_id": "local-demo",
+        "load1": 0.45,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:21.978620569Z",
+        "node_id": "local-demo",
+        "load1": 0.41,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:26.982051118Z",
+        "node_id": "local-demo",
+        "load1": 0.38,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:31.978939739Z",
+        "node_id": "local-demo",
+        "load1": 0.35,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:36.982273196Z",
+        "node_id": "local-demo",
+        "load1": 0.4,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:41.982074387Z",
+        "node_id": "local-demo",
+        "load1": 0.37,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:46.978829982Z",
+        "node_id": "local-demo",
+        "load1": 0.34,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:51.978570243Z",
+        "node_id": "local-demo",
+        "load1": 0.31,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:34:56.982566769Z",
+        "node_id": "local-demo",
+        "load1": 0.29,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:35:01.979108578Z",
+        "node_id": "local-demo",
+        "load1": 0.26,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:35:06.982719889Z",
+        "node_id": "local-demo",
+        "load1": 0.24,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:35:11.978266662Z",
+        "node_id": "local-demo",
+        "load1": 0.22,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:35:16.97911355Z",
+        "node_id": "local-demo",
+        "load1": 0.2,
+        "source": "proc"
+      },
+      {
+        "time": "2026-12-31T13:35:21.98246909Z",
+        "node_id": "local-demo",
+        "load1": 0.19,
+        "source": "proc"
       }
     ],
     "node:worker-1": [
@@ -561974,13 +563378,13 @@
   ],
   "sources": {
     "agent:local-demo": {
-      "cursor": "1798722951",
-      "last_seen": "2026-12-31T13:15:51.990533284Z"
+      "cursor": "1798724121",
+      "last_seen": "2026-12-31T13:35:21.986167229Z"
     },
     "correlator": {
-      "cursor": "2026-12-31T13:15:52Z",
-      "last_seen": "2026-12-31T13:15:52.72960547Z"
+      "cursor": "2026-12-31T13:35:22Z",
+      "last_seen": "2026-12-31T13:35:22.731446978Z"
     }
   },
-  "updated": "2026-12-31T13:15:52.729605729Z"
+  "updated": "2026-12-31T13:35:22.731447199Z"
 }
